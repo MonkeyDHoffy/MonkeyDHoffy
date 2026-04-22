@@ -100,4 +100,4 @@ Ich bin offen für Junior-Positionen im Frontend oder Fullstack-Bereich – remo
 
 ---
 
-<p align="center"><i>"Code is like humor. When you have to explain it, it's bad." – Cory House</i></p>
+<p align="center"><i>:)</i></p>
