@@ -41,7 +41,7 @@ Mein Hauptprojekt seit Oktober 2026: ein 2D-Online-Multiplayer-Game mit eigenem 
 Strategiespiel für den Epic AI MegaJam 2026, in fünf Tagen gebaut. Unreal Engine mit C++, Online-Modus über einen eigenen Relay-Server, Launcher mit Auto-Update und Musik aus einer eigenen KI-Pipeline.
 
 **[El Pollo Loco](https://github.com/MonkeyDHoffy/El-Pollo-Loco)**  
-Mein erstes Spiel, ein Jump'n'Run in reinem JavaScript mit Klassen, Animationen und Sound. Komplett von Hand geschrieben.
+Mein erstes Spiel, ein Jump'n'Run in reinem JavaScript mit Klassen, Animationen und Sound.
 
 Clips zu den Spielen kommen bald auf [hoffja.de](https://www.hoffja.de).
 
