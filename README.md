@@ -35,10 +35,10 @@ Ein Agent steuert ein zweites KI-Tool für Grafiken, ein anderer erstellt Releas
 Eigene Spiele zu bauen macht mir von allem am meisten Spaß. Dabei lerne ich ständig neue Engines und Werkzeuge kennen. Die Repos sind privat, damit niemand die Spiele einfach kopiert.
 
 **Demolishion Acorns**  
-Mein Hauptprojekt seit Oktober 2026: ein 2D-Online-Multiplayer-Game mit eigenem Spielserver für Browser und Windows. Godot 4, über 1.100 Commits, eigene Tools in Python und generierte Sounds über die ElevenLabs-API.
+Mein Hauptprojekt, ein 2D-Online-Multiplayer-Game mit eigenem Spielserver für Browser und Windows. Godot 4, über 1.100 Commits, eigene Tools in Python und generierte Sounds über die ElevenLabs-API.
 
 **Director's Bluff**  
-Strategiespiel für den Epic AI MegaJam 2026, in fünf Tagen gebaut. Unreal Engine mit C++, Online-Modus über einen eigenen Relay-Server, Launcher mit Auto-Update und Musik aus einer eigenen KI-Pipeline.
+Strategiespiel für den Epic AI MegaJam, in fünf Tagen gebaut. Unreal Engine mit C++, Online-Modus über einen eigenen Relay-Server, Launcher mit Auto-Update und Musik aus einer eigenen KI-Pipeline.
 
 **[El Pollo Loco](https://github.com/MonkeyDHoffy/El-Pollo-Loco)**  
 Mein erstes Spiel, ein Jump'n'Run in reinem JavaScript mit Klassen, Animationen und Sound.
