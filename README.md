@@ -1,103 +1,59 @@
-<h1 align="center">Hi, ich bin Jannik 👋</h1>
+<h1 align="center">Hi, ich bin Jannik</h1>
 
 <p align="center">
-  <strong>Junior Frontend Developer · Angular · React · TypeScript</strong><br/>
-  Saarland, Deutschland &nbsp;|&nbsp; 
+  <strong>Software Developer · KI & Automatisierung</strong><br/>
+  Saarlouis &nbsp;|&nbsp;
   <a href="https://www.linkedin.com/in/jannik-hoff">LinkedIn</a> &nbsp;|&nbsp;
-  <a href="https://www.hoffja.de">Portfolio</a>
+  <a href="https://www.hoffja.de">hoffja.de</a>
 </p>
 
 ---
 
-## Über mich
+## Was ich baue
 
-Ich bin Quereinsteiger mit echter Leidenschaft für sauberen, funktionalen Code. Seit 2024 bilde ich mich intensiv zum Webentwickler aus – Frontend-Kurs abgeschlossen, Backend (Node.js, Django) aktuell in Ausbildung bei der **Developer Akademie**.
+KI-Agenten, Workflow-Automatisierung und Webanwendungen mit TypeScript, React und Next.js. Mich interessiert vor allem, wie man wiederkehrende Arbeit so automatisiert, dass das Ergebnis geprüft und verlässlich ist.
 
-Was mich antreibt: Ideen in laufende Anwendungen verwandeln. Ich baue Projekte von Grund auf, iteriere konsequent und lerne durch echtes Tun.
+Programmieren habe ich bei der Developer Akademie gelernt (Frontend abgeschlossen, Backend läuft). Danach war ich sechs Monate bei einer Digitalagentur im Bereich AI & Automation und habe dort eigene Projekte verantwortet: Protokoll-Workflows mit KI, interne Agenten und ein Tool für automatisierte Website-Prüfungen. Heute arbeite ich mit Coding-Agenten wie Claude Code und baue mir dafür eigene Skills.
 
----
-
-## Tech Stack
-
-**Frontend**
-
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-
-**Backend (in Ausbildung)**
-
-![NodeJS](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-![Python](https://img.shields.io/badge/Python-14354C?style=for-the-badge&logo=python&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-
-**Tools**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+Viele meiner Projekte sind privat, weil sie für Kunden entstanden sind. Gerne zeige ich sie im Gespräch.
 
 ---
 
 ## Projekte
 
-### 🗂️ [Join – Projektmanagement-Tool](https://github.com/MonkeyDHoffy/Join-a-project-management-tool)
-> Kanban-Board-App im 3er-Team · Vanilla JS · HTML · CSS · 670+ Commits
+**[PollApp](https://github.com/MonkeyDHoffy/PollApp)** · [Live](https://pollapp.hoffja.de)  
+Umfrage-Plattform mit Magic-Link-Login, Echtzeit-Ergebnissen, CSV-Export und Mehrsprachigkeit. Angular 21 (Signals) und Supabase.
 
-Full-Featured Projektmanagement-App mit Drag & Drop Board, Aufgabenverwaltung, Kontaktliste und Nutzerauthentifizierung.
+**Eigene Claude-Code-Skills** (privat)  
+Eigene Skills für Claude Code. Ein Agent steuert ein zweites KI-Tool für Grafiken, ein anderer erstellt Releases aus einem sauberen Worktree, während mehrere Sessions parallel laufen.
 
----
+**Website-Prüftool** (privat, wird gerade neu aufgebaut)  
+Prüft Websites automatisch auf Barrierefreiheit, Cookie-Consent, Tracking und Fehler. TypeScript, Node.js, Playwright, axe-core, SQLite. Umfangreiche Testsuite, CI, Architekturentscheidungen als ADRs.
 
-### 🅰️ [Angular Portfolio](https://github.com/MonkeyDHoffy/Angular-Portfolio)
-> Angular 17 · TypeScript · TailwindCSS · SCSS · Vite
+**Websites für Gastronomie in Saarlouis** (privat, Kundenaufträge)  
+Next.js mit Payload CMS, damit die Betreiber Inhalte selbst pflegen können. Docker.
 
-Persönliche Portfolio-Website, vollständig responsiv mit animierten Sektionen und moderner Komponentenstruktur.
+**Spiele** (privat)  
+In meiner Freizeit baue ich Spiele mit Godot und Unreal Engine, zum Beispiel ein Online-Multiplayer-Game und ein Game-Jam-Projekt, das in fünf Tagen entstanden ist.
 
----
-
-### ⚛️ [React Portfolio](https://github.com/MonkeyDHoffy/React-Portfolio)
-> React · Vite · TailwindCSS · JavaScript
-
-Single-Page-Portfolio in React mit flüssigen Übergängen und sauberem Komponentenaufbau.
-
----
-
-### 🐔 [El Pollo Loco – Jump & Run Game](https://github.com/MonkeyDHoffy/El-Pollo-Loco)
-> Vanilla JavaScript · OOP · 141 Commits
-
-Browser-basiertes Jump-and-Run-Spiel komplett in Vanilla JS mit Klassen-Hierarchie, Animations-Engine und Sound-System.
+**[Join](https://github.com/MonkeyDHoffy/Join-a-project-management-tool)**  
+Kanban-Tool im Dreierteam, Vanilla JavaScript. Mein erstes Projekt mit echter Teamarbeit über Git.
 
 ---
 
-### 📱 [MyHabits – Habit Tracker App](https://github.com/MonkeyDHoffy/MyHabits-)
-> React Native · Expo · TypeScript
+## Stack
 
-Mobile App für iOS & Android zur täglichen Gewohnheitsverfolgung.
-
----
-
-## GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=MonkeyDHoffy&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
-  &nbsp;
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MonkeyDHoffy&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
-</p>
+**Sprachen & Frameworks:** TypeScript, JavaScript, React, Next.js, Angular, Node.js, Python (Grundlagen)  
+**Daten:** Supabase, PostgreSQL (inkl. Row Level Security), SQLite  
+**Automatisierung & KI:** Claude Code, MCP, Langdock, n8n, Power Platform  
+**Testing & Betrieb:** Playwright, Vitest, GitHub Actions, Docker, nginx
 
 ---
 
 ## Kontakt
 
-Ich bin offen für Junior-Positionen im Frontend oder Fullstack-Bereich – remote oder Saarland/Umgebung.
+Ich suche eine Festanstellung, remote oder hybrid im Saarland und in Luxemburg. Verfügbar ab sofort.
 
-📫 **hoffjannik95@gmail.com**  
-💼 **[linkedin.com/in/jannik-hoff](https://www.linkedin.com/in/jannik-hoff)**  
-🌐 **[hoffja.de](https://www.hoffja.de)**
-
----
-
-<p align="center"><i>:)</i></p>
+📫 hoffjannik95@gmail.com  
+💼 [linkedin.com/in/jannik-hoff](https://www.linkedin.com/in/jannik-hoff)  
+🌐 [hoffja.de](https://www.hoffja.de)
