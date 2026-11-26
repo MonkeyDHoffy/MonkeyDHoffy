@@ -15,8 +15,6 @@ KI-Agenten, Workflow-Automatisierung und Webanwendungen mit TypeScript, React un
 
 Programmieren habe ich bei der Developer Akademie gelernt (Frontend abgeschlossen, Backend läuft). Danach war ich sechs Monate bei einer Digitalagentur im Bereich AI & Automation und habe dort eigene Projekte verantwortet: Protokoll-Workflows mit KI, interne Agenten und ein Tool für automatisierte Website-Prüfungen. Heute arbeite ich mit Coding-Agenten wie Claude Code und baue mir dafür eigene Skills.
 
-Viele meiner Projekte sind privat, weil sie für Kunden entstanden sind. Gerne zeige ich sie im Gespräch.
-
 ---
 
 ## Projekte
