@@ -33,11 +33,25 @@ Prüft Websites automatisch auf Barrierefreiheit, Cookie-Consent, Tracking und F
 **Websites für Gastronomie in Saarlouis** (privat, Kundenaufträge)  
 Next.js mit Payload CMS, damit die Betreiber Inhalte selbst pflegen können. Docker.
 
-**Spiele** (privat)  
-In meiner Freizeit baue ich Spiele mit Godot und Unreal Engine, zum Beispiel ein Online-Multiplayer-Game und ein Game-Jam-Projekt, das in fünf Tagen entstanden ist.
-
 **[Join](https://github.com/MonkeyDHoffy/Join-a-project-management-tool)**  
 Kanban-Tool im Dreierteam, Vanilla JavaScript. Mein erstes Projekt mit echter Teamarbeit über Git.
+
+---
+
+## Spiele
+
+Eigene Spiele zu bauen macht mir von allem am meisten Spaß. Dabei lerne ich ständig neue Engines und Werkzeuge kennen. Die Repos sind privat, damit niemand die Spiele einfach kopiert.
+
+**Demolishion Acorns**  
+Mein Hauptprojekt seit Oktober 2026: ein 2D-Arena-Shooter mit Multiplayer für Browser und Windows. Godot 4, über 1.100 Commits, eigene Tools in Python und generierte Sounds über die ElevenLabs-API.
+
+**Director's Bluff**  
+Strategiespiel für den Epic AI MegaJam 2026, in fünf Tagen gebaut. Unreal Engine mit C++, Online-Modus über einen eigenen Relay-Server, Launcher mit Auto-Update und Musik aus einer eigenen KI-Pipeline.
+
+**[El Pollo Loco](https://github.com/MonkeyDHoffy/El-Pollo-Loco)**  
+Mein erstes Spiel, ein Jump'n'Run in reinem JavaScript mit Klassen, Animationen und Sound. Komplett von Hand geschrieben.
+
+Clips zu den Spielen kommen bald auf [hoffja.de](https://www.hoffja.de).
 
 ---
 
