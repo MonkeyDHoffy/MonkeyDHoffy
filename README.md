@@ -19,20 +19,14 @@ Programmieren habe ich bei der Developer Akademie gelernt (Frontend abgeschlosse
 
 ## Projekte
 
-**[PollApp](https://github.com/MonkeyDHoffy/PollApp)** · [Live](https://pollapp.hoffja.de)  
-Umfrage-Plattform mit Magic-Link-Login, Echtzeit-Ergebnissen, CSV-Export und Mehrsprachigkeit. Angular 21 (Signals) und Supabase.
-
-**Eigene Claude-Code-Skills** (privat)  
-Eigene Skills für Claude Code. Ein Agent steuert ein zweites KI-Tool für Grafiken, ein anderer erstellt Releases aus einem sauberen Worktree, während mehrere Sessions parallel laufen.
-
 **Website-Prüftool** (privat, wird gerade neu aufgebaut)  
 Prüft Websites automatisch auf Barrierefreiheit, Cookie-Consent, Tracking und Fehler. TypeScript, Node.js, Playwright, axe-core, SQLite. Umfangreiche Testsuite, CI, Architekturentscheidungen als ADRs.
 
 **Websites für Gastronomie in Saarlouis** (privat, Kundenaufträge)  
 Next.js mit Payload CMS, damit die Betreiber Inhalte selbst pflegen können. Docker.
 
-**[Join](https://github.com/MonkeyDHoffy/Join-a-project-management-tool)**  
-Kanban-Tool im Dreierteam, Vanilla JavaScript. Mein erstes Projekt mit echter Teamarbeit über Git.
+**Eigene Claude-Code-Skills** (privat)  
+Ein Agent steuert ein zweites KI-Tool für Grafiken, ein anderer erstellt Releases aus einem sauberen Worktree, während mehrere Sessions parallel laufen.
 
 ---
 
@@ -50,6 +44,16 @@ Strategiespiel für den Epic AI MegaJam 2026, in fünf Tagen gebaut. Unreal Engi
 Mein erstes Spiel, ein Jump'n'Run in reinem JavaScript mit Klassen, Animationen und Sound. Komplett von Hand geschrieben.
 
 Clips zu den Spielen kommen bald auf [hoffja.de](https://www.hoffja.de).
+
+---
+
+## Aus der Developer Akademie
+
+**[PollApp](https://github.com/MonkeyDHoffy/PollApp)** · [Live](https://pollapp.hoffja.de)  
+Umfrage-Plattform mit Magic-Link-Login, Echtzeit-Ergebnissen und CSV-Export. Angular und Supabase.
+
+**[Join](https://github.com/MonkeyDHoffy/Join-a-project-management-tool)**  
+Kanban-Tool im Dreierteam, Vanilla JavaScript. Mein erstes Projekt mit echter Teamarbeit über Git.
 
 ---
 
